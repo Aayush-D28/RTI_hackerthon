@@ -1,0 +1,3 @@
+export default function HelpPage() {
+  return <main className="mx-auto max-w-3xl px-5 py-20 lg:px-8"><p className="text-xs font-semibold uppercase tracking-[.16em] text-primary">Help</p><h1 className="mt-3 font-serif text-5xl font-semibold tracking-tight">How can we help?</h1><p className="mt-6 text-lg leading-8 text-muted-foreground">Start with the Rights Navigator, or choose a focused assistant from the navigation. Nyaya provides general information, not legal advice.</p><a className="mt-8 inline-flex rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground" href="/">Back to home</a></main>
+}

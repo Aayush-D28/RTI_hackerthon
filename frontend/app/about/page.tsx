@@ -1,0 +1,3 @@
+export default function AboutPage() {
+  return <main className="mx-auto max-w-3xl px-5 py-20 lg:px-8"><p className="text-xs font-semibold uppercase tracking-[.16em] text-primary">About Nyaya</p><h1 className="mt-3 font-serif text-5xl font-semibold tracking-tight">Civic clarity, built for everyone.</h1><p className="mt-6 text-lg leading-8 text-muted-foreground">Nyaya helps citizens understand rights, public services, and official processes in clear, actionable language.</p><a className="mt-8 inline-flex rounded-lg bg-primary px-4 py-3 text-sm font-semibold text-primary-foreground" href="/">Back to home</a></main>
+}
